@@ -2,7 +2,7 @@
 
 # 💊 Hospital Pharmacy & Inventory System
 
-### Hospital Management · SQL Case Study 2
+### Hospital Management · SQL Case Study 
 
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Database](https://img.shields.io/badge/Database-hospital__pharmacy__db-success?style=for-the-badge) ![Questions](https://img.shields.io/badge/Questions-10-orange?style=for-the-badge) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
@@ -23,7 +23,7 @@ This project is a **SQL case study on Hospital Management**. It designs a relati
 | | |
 |:--|:--|
 | 🏥 **Domain** | Hospital Management |
-| 📌 **Case Study** | 2 - Pharmacy & Inventory |
+| 📌 **Case Study** |  - Pharmacy & Inventory |
 | 🗄️ **Tables** | 5 |
 | ❓ **SQL Questions** | 10 |
 
