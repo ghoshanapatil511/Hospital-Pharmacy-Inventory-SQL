@@ -1,4 +1,4 @@
-# Case Study 2: Hospital Pharmacy & Inventory System
+# Case Study : Hospital Pharmacy & Inventory System
 
 **Domain:** Hospital Management  
 **Database:** `hospital_pharmacy_db`  
